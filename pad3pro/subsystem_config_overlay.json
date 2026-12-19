@@ -1,0 +1,6 @@
+{
+    "qualcomm_soc": {
+        "path": "device/soc/qualcomm",
+        "name": "qualcomm_soc"
+    }
+}

@@ -1,0 +1,7 @@
+out/
+*.img
+*.ko
+*.so
+*.swp
+*~
+.DS_Store
