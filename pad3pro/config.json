@@ -285,7 +285,8 @@
                 {
                     "component": "skia",
                     "features": [
-                        "skia_feature_upgrade = true"
+                        "skia_feature_upgrade = true",
+                        "skia_feature_use_vulkan = true"
                     ]
                 },
                 {
