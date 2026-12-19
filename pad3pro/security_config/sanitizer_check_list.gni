@@ -1342,6 +1342,7 @@ bypass_update_service = [
 
 # graphic_2d : //foundation/graphic/graphic_2d
 bypass_graphic_2d = [
+  "GLv4",
   "vulkan_loader",
   "libnative_vsync",
   "2d_graphics_source_ohos",
