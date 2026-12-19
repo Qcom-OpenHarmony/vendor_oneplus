@@ -140,7 +140,8 @@
                 {
                     "component": "init",
                     "features": [
-                        "init_feature_ab_partition = true"
+                        "init_feature_ab_partition = true",
+                        "init_extra_static_modules = \"//device/board/oneplus/pad3pro/super_init:super_lp_init\""
                     ]
                 }
             ]
