@@ -373,8 +373,7 @@
                         "graphic_2d_feature_rs_enable_eglimage = true",
                         "graphic_2d_feature_use_texgine = true",
                         "graphic_2d_feature_upgrade_skia = true",
-                        "graphic_2d_feature_enable_vulkan = true",
-                        "graphic_2d_feature_enable_opengl_to_vulkan = true"
+                        "graphic_2d_feature_enable_vulkan = true"
                     ]
                 },
                 {
