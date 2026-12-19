@@ -1,2 +1,3 @@
 const.product.hardwareversion=OPD2513
 const.product.cpu.abilist=arm64-v8a
+const.graphic.gl_to_vk_support=true
