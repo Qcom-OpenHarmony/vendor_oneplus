@@ -17,8 +17,17 @@
     <!--decor enable is true means app main window show decoration-->
     <decor enable="false">
         <!--supportedMode could be configed as fullscreen, floating, split or the combination of them-->
-        <supportedMode>floating fullscreen</supportedMode>
+        <supportedMode>floating fullscreen split</supportedMode>
     </decor>
+    <!--Unified Desktop / Free Multi-Window (合一桌面 / 自由多窗) config for TabletSmartWindow-->
+    <freeMultiWindow enable="true">
+        <decor enable="true">
+            <supportedMode>floating fullscreen split</supportedMode>
+        </decor>
+        <defaultWindowMode>102</defaultWindowMode>
+        <maxMainFloatingWindowNumber>20</maxMainFloatingWindowNumber>
+        <defaultDragResizeType>1</defaultDragResizeType>
+    </freeMultiWindow>
     <!--max number of main window that could be shown on display-->
     <maxAppWindowNumber>100</maxAppWindowNumber>
     <!--minimizeByOther enable is true means fullscreen window will be minmized by other fullscreen window-->

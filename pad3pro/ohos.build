@@ -3,10 +3,12 @@
     "product_pad3pro": {
       "module_list": [
         "//vendor/oneplus/pad3pro/hdf_config/uhdf:hdf_config",
+        "//vendor/oneplus/pad3pro/hals/audio:hdf_audio_config",
         "//vendor/oneplus/pad3pro/etc:product_etc_conf",
         "//vendor/oneplus/pad3pro/preinstall-config:preinstall-config",
         "//vendor/oneplus/pad3pro/resourceschedule:resourceschedule",
-        "//vendor/oneplus/pad3pro/window_config:window_config"
+        "//vendor/oneplus/pad3pro/window_config:window_config",
+        "//vendor/oneplus/pad3pro/image_conf:custom_image_conf"
       ]
     }
   },
