@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<thermal version="0.01" product="pad3pro">
+
+    <base>
+        <item tag="sim_tz" value="0"/>
+    </base>
+
+    <polling name="thermal">
+        <group name="actual" interval="5000">
+            <thermal_zone type="cpu-1-0-1"/>
+            <thermal_zone type="cpu-0-0-0"/>
+            <thermal_zone type="gpuss-0"/>
+            <thermal_zone type="battery"/>
+            <thermal_zone type="chg_cp_therm"/>
+        </group>
+        <group name="sim" interval="30000">
+            <thermal_node type="soc" path="data/service/el0/thermal/sensor/soc/temp"/>
+            <thermal_node type="cpu" path="data/service/el0/thermal/sensor/cpu/temp"/>
+            <thermal_node type="battery" path="data/service/el0/thermal/sensor/battery/temp"/>
+            <thermal_node type="charger" path="data/service/el0/thermal/sensor/charger/temp"/>
+        </group>
+    </polling>
+
+    <tracing outpath="/data/log/thermal/thermal-log">
+        <node>
+            <title name="cpu-prime"/>
+            <value path="/sys/class/thermal/thermal_zone25/temp"/>
+        </node>
+        <node>
+            <title name="gpu"/>
+            <value path="/sys/class/thermal/thermal_zone36/temp"/>
+        </node>
+        <node>
+            <title name="battery"/>
+            <value path="/sys/class/thermal/thermal_zone77/temp"/>
+        </node>
+    </tracing>
+</thermal>
