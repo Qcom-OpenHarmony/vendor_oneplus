@@ -4,3 +4,4 @@ const.product.name=OnePlus Pad 3 Pro
 const.build.product=pad3pro
 const.product.model=OPD2513
 const.bms.supportAppTypes=default,tablet,phone,2in1
+const.distributed_file_property.enabled=false
