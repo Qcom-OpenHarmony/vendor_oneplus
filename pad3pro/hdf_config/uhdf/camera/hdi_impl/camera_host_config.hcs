@@ -1,6 +1,6 @@
 root {
     module="camera";
     vdiLibList = [
-         "libcamera_daemon.so"
+        "libcamera_host_vdi_impl_1.0.z.so"
     ];
 }
