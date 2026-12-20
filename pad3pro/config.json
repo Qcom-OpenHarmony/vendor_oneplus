@@ -357,6 +357,15 @@
             ]
         },
         {
+            "subsystem": "tee",
+            "components": [
+                {
+                    "component": "tee_client",
+                    "features": []
+                }
+            ]
+        },
+        {
             "subsystem": "usb",
             "components": [
                 {
