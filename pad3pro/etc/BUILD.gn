@@ -33,6 +33,13 @@ ohos_prebuilt_etc("gesture_navigation_setting_config") {
   part_name = "product_pad3pro"
 }
 
+ohos_prebuilt_etc("vendor_file_contexts_stub") {
+  source = "./selinux/targeted/contexts/file_contexts"
+  install_images = [ chipset_base_dir ]
+  relative_install_dir = "selinux/targeted/contexts"
+  part_name = "product_pad3pro"
+}
+
 group("product_etc_conf") {
   deps = [
     ":bootanimation_custom_config",
@@ -40,5 +47,6 @@ group("product_etc_conf") {
     ":para_for_chip_prod",
     ":para_for_sys_prod",
     ":poweroff_config_config",
+    ":vendor_file_contexts_stub",
   ]
 }
