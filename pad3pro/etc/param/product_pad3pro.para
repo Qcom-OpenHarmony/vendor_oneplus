@@ -11,4 +11,6 @@ const.product.preview.enable_uiservice=false
 const.abilityms.enable_uiservice=false
 const.window.multiWindowUIType=TabletSmartWindow
 persist.systemui.live2=true
+persist.sys.graphic.GpuApitype=1
+const.graphic.gl_to_vk_support=true
 abilitymanagerservice.support.appgallery.selector=false

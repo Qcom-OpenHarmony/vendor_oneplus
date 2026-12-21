@@ -1,9 +1,5 @@
 {
     "cust.bootanimation.pics": "/system/etc/graphic/bootpic.zip",
-    "cust.bootanimation.sounds": "",
-    "cust.bootanimation.video": "",
-    "cust.bootanimation.video_extra": "",
-    "cust.bootanimation.video_default": "",
-    "cust.bootanimation.rotate_screen_id": "-1",
-    "cust.bootanimation.rotate_degree": "0"
+    "cust.bootanimation.sounds": "/system/etc/graphic/bootsound.wav",
+    "cust.bootanimation.video": ""
 }
