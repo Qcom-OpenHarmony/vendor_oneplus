@@ -9,7 +9,7 @@
     "api_version": 8,
     "enable_ramdisk": true,
     "enable_absystem": true,
-    "build_selinux": false,
+    "build_selinux": true,
     "build_seccomp": false,
     "kernel_type": "linux",
     "kernel_version": "linux-6.12",
