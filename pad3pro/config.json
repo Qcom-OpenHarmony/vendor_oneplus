@@ -25,6 +25,14 @@
                 {
                     "component": "selinux_adapter",
                     "features": []
+                },
+                {
+                    "component": "huks",
+                    "features": [
+                        "huks_security_level = \"software\"",
+                        "huks_use_rkc_in_standard = true",
+                        "huks_use_rkc_in_standard_path = \"/data/data/huks_service\""
+                    ]
                 }
             ]
         },
@@ -106,6 +114,12 @@
                     "features": [
                         "drivers_peripheral_display_community = true",
                         "drivers_peripheral_display_vdi_default = true"
+                    ]
+                },
+                {
+                    "component": "drivers_peripheral_power",
+                    "features": [
+                        "drivers_peripheral_power_faster_retry_of_sleep = true"
                     ]
                 },
                 {
