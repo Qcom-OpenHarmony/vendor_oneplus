@@ -14,6 +14,13 @@ ohos_prebuilt_etc("para_for_sys_prod") {
   part_name = "product_pad3pro"
 }
 
+ohos_prebuilt_etc("hgm_policy_config") {
+  source = "./graphic/hgm_policy_config.xml"
+  install_images = [ sys_prod_base_dir ]
+  relative_install_dir = "graphic"
+  part_name = "product_pad3pro"
+}
+
 ohos_prebuilt_etc("bootanimation_custom_config") {
   source = "./bootanimation/bootanimation_custom_config.json"
   install_images = [ chipset_base_dir ]
@@ -37,6 +44,7 @@ group("product_etc_conf") {
   deps = [
     ":bootanimation_custom_config",
     ":gesture_navigation_setting_config",
+    ":hgm_policy_config",
     ":para_for_chip_prod",
     ":para_for_sys_prod",
     ":poweroff_config_config",

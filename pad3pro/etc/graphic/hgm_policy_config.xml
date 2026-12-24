@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Hyper Graphic Manager (HGM) Dynamic Refresh Rate Policy
+  Target: OnePlus Pad 3 Pro (OPD2513 / Qualcomm SM8850)
+  Panel: 13.2" 3392x2400 IPS LCD Video-mode (30 / 48 / 50 / 60 / 90 / 120 / 144Hz)
+-->
+<HgmConfig version="1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Default to Dynamic (-1): 60Hz idle <-> 120/144Hz interactive -->
+    <Param name="default_refreshrate_mode" value="-1"/>
+    <Param name="ability_enable" value="1"/>
+    <Param name="hover_frame_up_config" value="1"/>
+    <Param name="p3_node_count_config" value="1"/>
+    <Param name="is_covered_surface_close_p3_config" value="1"/>
+
+    <!-- Settings UI refresh rate tiers (matches RefreshRateUtils.ets: -1=Dynamic, 1=60, 2=120, 3=144) -->
+    <Params name="refresh_rate_4settings">
+        <Setting name="-1" id="-1"/>
+        <Setting name="60" id="1"/>
+        <Setting name="120" id="2"/>
+        <Setting name="144" id="3"/>
+    </Params>
+
+    <Params name="refreshRate_strategy_config">
+        <!-- Fixed tiers -->
+        <Strategy name="1" min="60" max="60" dynamicMode="0" pointerMode="0" idleFps="60"/>
+        <Strategy name="2" min="120" max="120" dynamicMode="0" pointerMode="0" idleFps="120"/>
+        <Strategy name="3" min="144" max="144" dynamicMode="0" pointerMode="0" idleFps="144"/>
+        <!-- Dynamic tiers: touch/pointer boosts to max, drops to idleFps after upTimeOut ms -->
+        <Strategy name="4" min="60" max="120" dynamicMode="1" pointerMode="1" idleFps="60" upTimeOut="1500"/>
+        <Strategy name="5" min="60" max="144" dynamicMode="1" pointerMode="1" idleFps="60" upTimeOut="1500"/>
+        <Strategy name="6" min="60" max="90" dynamicMode="1" pointerMode="1" idleFps="60" upTimeOut="1500"/>
+        <Strategy name="7" min="30" max="60" dynamicMode="1" pointerMode="1" idleFps="60" upTimeOut="1000"/>
+    </Params>
+
+    <Params name="safe_vote" switch="1"/>
+    <Params name="rs_video_frame_rate_vote_config" switch="1"/>
+
+    <!-- Screen 0 is queried as screen0_LTPO by HgmScreenInfo::GetScreenType(0) -->
+    <Params name="screen_strategy_config">
+        <Strategy name="screen0_LTPO" type="LTPO-DEFAULT"/>
+        <Strategy name="screen0_LTPS" type="LTPO-DEFAULT"/>
+    </Params>
+
+    <Params name="screen_config" type="LTPO-DEFAULT">
+        <Category name="supported_mode">
+            <Mode name="default" value="-1 1 2 3"/>
+        </Category>
+
+        <!-- Dynamic mode (-1): 60Hz idle <-> 144Hz touch/animation, hardware DRM mode switching (LTPO switch=0) -->
+        <Setting id="-1" strategy="5">
+            <Category name="LTPO_config">
+                <Ltpo name="switch" value="0"/>
+                <Ltpo name="adaptiveSync" value="0"/>
+                <Ltpo name="vBlankIdleCorrectSwitch" value="0"/>
+                <Ltpo name="lowRateToHighQuickSwitch" value="1"/>
+            </Category>
+            <Category name="performance_config">
+                <Ltpo name="pluseNum" value="1"/>
+                <Ltpo name="piplineDelayModeEnable" value="1"/>
+            </Category>
+            <Category name="property_animation_dynamic_settings">
+                <DynamicSettings name="translate">
+                    <SpeedThresholds name="1" min="0" max="100" preferred_fps="60"/>
+                    <SpeedThresholds name="2" min="100" max="300" preferred_fps="90"/>
+                    <SpeedThresholds name="3" min="300" max="700" preferred_fps="120"/>
+                    <SpeedThresholds name="4" min="700" max="-1" preferred_fps="144"/>
+                </DynamicSettings>
+                <DynamicSettings name="scale">
+                    <SpeedThresholds name="1" min="0" max="100" preferred_fps="60"/>
+                    <SpeedThresholds name="2" min="100" max="500" preferred_fps="120"/>
+                    <SpeedThresholds name="3" min="500" max="-1" preferred_fps="144"/>
+                </DynamicSettings>
+                <DynamicSettings name="rotation">
+                    <SpeedThresholds name="1" min="0" max="-1" preferred_fps="120"/>
+                </DynamicSettings>
+            </Category>
+            <Category name="ace_scene_dynamic_settings">
+                <DynamicSettings name="scroller">
+                    <SpeedThresholds name="1" min="0" max="100" preferred_fps="60"/>
+                    <SpeedThresholds name="2" min="100" max="300" preferred_fps="90"/>
+                    <SpeedThresholds name="3" min="300" max="700" preferred_fps="120"/>
+                    <SpeedThresholds name="4" min="700" max="-1" preferred_fps="144"/>
+                </DynamicSettings>
+            </Category>
+            <Category name="app_list" multi_app_strategy="focus">
+                <App name="com.ohos.sceneboard" strategy="5"/>
+                <App name="com.ohos.settings" strategy="4"/>
+            </Category>
+        </Setting>
+
+        <!-- Standard mode (1): Fixed 60Hz -->
+        <Setting id="1" strategy="1">
+            <Category name="LTPO_config">
+                <Ltpo name="switch" value="0"/>
+                <Ltpo name="adaptiveSync" value="0"/>
+            </Category>
+            <Category name="performance_config">
+                <Ltpo name="pluseNum" value="1"/>
+                <Ltpo name="piplineDelayModeEnable" value="1"/>
+            </Category>
+        </Setting>
+
+        <!-- High mode (2): Fixed 120Hz -->
+        <Setting id="2" strategy="2">
+            <Category name="LTPO_config">
+                <Ltpo name="switch" value="0"/>
+                <Ltpo name="adaptiveSync" value="0"/>
+            </Category>
+            <Category name="performance_config">
+                <Ltpo name="pluseNum" value="1"/>
+                <Ltpo name="piplineDelayModeEnable" value="1"/>
+            </Category>
+        </Setting>
+
+        <!-- Ultra mode (3): Fixed 144Hz -->
+        <Setting id="3" strategy="3">
+            <Category name="LTPO_config">
+                <Ltpo name="switch" value="0"/>
+                <Ltpo name="adaptiveSync" value="0"/>
+            </Category>
+            <Category name="performance_config">
+                <Ltpo name="pluseNum" value="1"/>
+                <Ltpo name="piplineDelayModeEnable" value="1"/>
+            </Category>
+        </Setting>
+    </Params>
+</HgmConfig>
