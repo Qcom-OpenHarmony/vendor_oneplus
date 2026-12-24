@@ -33,11 +33,11 @@ root {
                 maxBlocksPerSecond = 2073600;
                 blockSizeWidth = 16;
                 blockSizeHeight = 16;
-                supportPixelFmts = [28, 25, 24, 20, 12];
-                measuredFrameRate = [320, 240, 165, 165, 720, 480, 149, 149, 1280, 720, 73, 73, 1920, 1080, 18, 18];
+                supportPixelFmts = [24, 25, 28, 12];
+                measuredFrameRate = [320, 240, 240, 240, 720, 480, 240, 240, 1280, 720, 120, 120, 1920, 1080, 120, 120, 3840, 2160, 60, 60];
                 bitRateMode = [1, 2];
                 minFrameRate = 1;
-                maxFrameRate = 60;
+                maxFrameRate = 120;
                 canSwapWidthHeight = true;
             }
             HDF_video_hw_enc_hevc_qcom {
@@ -63,11 +63,11 @@ root {
                 maxBlocksPerSecond = 2073600;
                 blockSizeWidth = 16;
                 blockSizeHeight = 16;
-                supportPixelFmts = [28, 25, 24, 20, 12];
-                measuredFrameRate = [320, 240, 165, 165, 720, 480, 149, 149, 1280, 720, 73, 73, 1920, 1080, 18, 18];
+                supportPixelFmts = [24, 25, 28, 12];
+                measuredFrameRate = [320, 240, 240, 240, 720, 480, 240, 240, 1280, 720, 120, 120, 1920, 1080, 120, 120, 3840, 2160, 60, 60];
                 bitRateMode = [1, 2];
                 minFrameRate = 1;
-                maxFrameRate = 60;
+                maxFrameRate = 120;
                 canSwapWidthHeight = true;
             }
         }
@@ -82,7 +82,7 @@ root {
                 processModeMask = [];
                 capsMask = [0x01];
                 minBitRate = 1;
-                maxBitRate = 10000000;
+                maxBitRate = 120000000;
                 minWidth = 144;
                 minHeight = 144;
                 maxWidth = 4096;
@@ -95,11 +95,11 @@ root {
                 maxBlocksPerSecond = 2073600;
                 blockSizeWidth = 16;
                 blockSizeHeight = 16;
-                supportPixelFmts = [24, 12];
-                measuredFrameRate = [320, 240, 617, 617, 720, 480, 559, 559, 1280, 720, 276, 276, 1920, 1080, 164, 164, 3840, 2160, 30, 30];
+                supportPixelFmts = [24, 25];
+                measuredFrameRate = [320, 240, 617, 617, 720, 480, 559, 559, 1280, 720, 276, 276, 1920, 1080, 164, 164, 3840, 2160, 60, 60];
                 bitRateMode = [];
                 minFrameRate = 1;
-                maxFrameRate = 60;
+                maxFrameRate = 120;
                 canSwapWidthHeight = true;
             }
             HDF_video_hw_dec_hevc_qcom {
@@ -125,11 +125,11 @@ root {
                 maxBlocksPerSecond = 2073600;
                 blockSizeWidth = 16;
                 blockSizeHeight = 16;
-                supportPixelFmts = [24, 12, 20];
-                measuredFrameRate = [352, 288, 700, 700, 720, 480, 700, 700, 640, 360, 980, 980, 1280, 720, 600, 600, 1920, 1080, 130, 130, 3840, 2160, 130, 130];
+                supportPixelFmts = [24, 25];
+                measuredFrameRate = [352, 288, 700, 700, 720, 480, 700, 700, 640, 360, 980, 980, 1280, 720, 600, 600, 1920, 1080, 130, 130, 3840, 2160, 120, 120];
                 bitRateMode = [];
-                minFrameRate = 0;
-                maxFrameRate = 0;
+                minFrameRate = 1;
+                maxFrameRate = 120;
                 canSwapWidthHeight = true;
             }
         }
