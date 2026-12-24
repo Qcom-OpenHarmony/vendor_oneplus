@@ -50,6 +50,8 @@
         <Setting id="-1" strategy="5">
             <Category name="LTPO_config">
                 <Ltpo name="switch" value="0"/>
+                <Ltpo name="maxTE" value="360"/>
+                <Ltpo name="maxTE144" value="432"/>
                 <Ltpo name="adaptiveSync" value="0"/>
                 <Ltpo name="vBlankIdleCorrectSwitch" value="0"/>
                 <Ltpo name="lowRateToHighQuickSwitch" value="1"/>
@@ -92,6 +94,8 @@
         <Setting id="1" strategy="1">
             <Category name="LTPO_config">
                 <Ltpo name="switch" value="0"/>
+                <Ltpo name="maxTE" value="360"/>
+                <Ltpo name="maxTE144" value="432"/>
                 <Ltpo name="adaptiveSync" value="0"/>
             </Category>
             <Category name="performance_config">
@@ -104,6 +108,8 @@
         <Setting id="2" strategy="2">
             <Category name="LTPO_config">
                 <Ltpo name="switch" value="0"/>
+                <Ltpo name="maxTE" value="360"/>
+                <Ltpo name="maxTE144" value="432"/>
                 <Ltpo name="adaptiveSync" value="0"/>
             </Category>
             <Category name="performance_config">
@@ -116,6 +122,8 @@
         <Setting id="3" strategy="3">
             <Category name="LTPO_config">
                 <Ltpo name="switch" value="0"/>
+                <Ltpo name="maxTE" value="432"/>
+                <Ltpo name="maxTE144" value="432"/>
                 <Ltpo name="adaptiveSync" value="0"/>
             </Category>
             <Category name="performance_config">
